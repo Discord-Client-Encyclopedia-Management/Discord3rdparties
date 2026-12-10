@@ -293,7 +293,7 @@ The following are server implementations that reimplement Discord's client-serve
 | [Spacebar Chat](https://spacebar.chat/) | Almost fully featured re-implementation of Discord API Server experimental branch implementing limited support for federation using ActivityPub as the server-server API | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🟢 Active |
 | [Hummus](https://hummus.sys42.net/) | 2017 Discord server reimplementation | [Closed source] | 🟠 Ask creator for permission | 🟢 Active |
 | [Harmony](https://codeberg.org/MelodyChat/Harmony) | Hard fork of Spacebar with certain parts heavily rewritten | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🟢 Active |
-| [Anticensor](https://codeberg.org/erkinalp/anticensor) | A three-way merge of Spacebar Chat and Harmony with extensions | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🧻🟢 Active |
+| [Anticensor](https://github.com/erkinalp/anticensor) | A three-way merge of Spacebar Chat and Harmony with extensions | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🧻🟢 Active |
 | [Miranda NG](https://miranda-ng.org) | Multi Protocol Program that supports Discord | [![C++][C++-Badge]][C++-Url] | 🟢 Yes  | 🟢 Active |
 | [Oldcord](https://github.com/oldcordapp/OldCordV3) | An open-source reimplementation of the old (2015-2018) Discord backend, including an on-demand client patcher. | [![JavaScript][JavaScript-Badge]][JavaScript-Url] | 🟢 Yes | 🔵 Active, official instance is down |
 | [Reflectcord](https://github.com/V3L0C1T13S/reflectcord) | Reimplementation of Discord API Server on top of Revolt.chat | [![JavaScript][JavaScript-Badge]][JavaScript-Url] [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🟠 On hiatus, since Jan 2024 | 
