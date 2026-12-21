@@ -43,7 +43,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 
 | Name | Features | Language(s) | Development Status |
 | :---: | :---: | :---: | :---: |
-| [Discord Android](https://play.google.com/store/apps/details?id=com.discord&fingerprint=1129189278619021403._iqMp85lJ8wwcey3i6XvuHeKLYA&attemptId=a267ef68-ca9f-435f-99a6-f6a11875cf6c) | Official Android client | [Closed source] | 🟢 Active[^10] |
+| [Discord Android](https://play.google.com/store/apps/details?id=com.discord&fingerprint=1129189278619021403._iqMp85lJ8wwcey3i6XvuHeKLYA&attemptId=a267ef68-ca9f-435f-99a6-f6a11875cf6c) | Official Android client | [Closed source] | 🟢 Active[^9] |
 | [Microcord](https://github.com/microcord/microcord) | A native Android Discord client remade in Kotlin with Android Views and XML with a lot of backports and features from new Discord, based on Discord Android 126.21 Stable. | [![Kotlin][Kotlin-Badge]][Kotlin-Url] | 🟢 🚽 Active |
 | [VendroidEnhanced](https://git.nin0.dev/nin0/VendroidEnhanced) | A fork of [Vencord/Vendroid](https://github.com/Vencord/Android) that improves upon the original project. | [![Kotlin][Kotlin-Badge]][Kotlin-Url] [![JavaScript][JavaScript-Badge]][JavaScript-Url] | 🟢 Active |
 | [Vendroid](https://github.com/Vencord/Vendroid) | [Vencord](https://github.com/Vendicated/Vencord) for Android! A WebView embedding the Discord site, loading [Vencord](https://github.com/Vendicated/Vencord) and adding some goodies. | [![Java][Java-Badge]][Java-Url] [![JavaScript][JavaScript-Badge]][JavaScript-Url] | 🟢 Active |
@@ -67,7 +67,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [CutTheCord](https://gitdab.com/distok/cutthecord) | Modular Client Mod for Discord's Android app. | [![Python][Python-Badge]][Python-Url] [![Java][Java-Badge]][Java-Url] | 🔴 Discontinued |
 | [OpenCord](https://github.com/X1nto/OpenCord) | An open-source implementation of the Discord Android app | [![Kotlin][Kotlin-Badge]][Kotlin-Url] | 🔴 Discontinued |
 | [Treecord](https://github.com/Treecord/Treecord) | A modded Discord client for Android! | [![Shell Script][Shell Script-Badge]][Shell Script-Url] | 🔴 Discontinued |
-| Bluecord | Modded client mod for Android | [Closed source] | ⛔ Malware (scams and spying)[^8] |
+| Bluecord | Modded client mod for Android | [Closed source] | ⛔ Malware (scams and spying)[^7] |
 
 ### iOS Clients & Mods
 
@@ -204,8 +204,8 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [LibreDiscord](https://gitlab.com/zipdox/librediscord/-/tree/master?ref_type=heads) | LibreDiscord is a free and open source voice and video client for Discord written in C using GTK3 and GLib. | [![C][C-Badge]][C-Url] | 🟢 Active |
 | [QTCord](https://github.com/mak448a/QTCord/) | A lightweight, native Discord client written in Python with QT. | [![Python][Python-Badge]][Python-Url] | 🟢 Active |
 | [Unicord](https://github.com/UnicordDev/Unicord) | Discord Client for Windows 10 and Windows 10 Mobile | [![C#][C#-Badge]][C#-Url] | 🟢 Active |
-| [Swiftcordv2](https://swiftcord.app) | Discord, but it finally feels good. | [Closed Source] | 🟢 🚽 Active <br/> ⛔️ *(Drama currently surrounding the client[^9]\)*
-| [Dissent](https://github.com/diamondburned/dissent) | Dissent (previously gtkcord4) is a third-party Discord client designed for a smooth, native experience on Linux desktops. | [![Go][Go-Badge]][Go-Url] | 🟢 Active <br/> ⛔ Does not mimic a real client[^7] |
+| [Swiftcordv2](https://swiftcord.app) | Discord, but it finally feels good. | [Closed Source] | 🟢 🚽 Active <br/> ⛔️ *(Drama currently surrounding the client[^8]\)*
+| [Dissent](https://github.com/diamondburned/dissent) | Dissent (previously gtkcord4) is a third-party Discord client designed for a smooth, native experience on Linux desktops. | [![Go][Go-Badge]][Go-Url] | 🟢 Active <br/> ⛔ Does not mimic a real client[^6] |
 | [MiniCord](https://github.com/thehatkid/Minicord) | A minimalist version of Discord based on the web version. | [![C++][C++-Badge]][C++-Url] | 🔵 Work In Progress </br>🟠 On hiatus, since Feb 2024  |
 | [Paicord](https://github.com/llsc12/Paicord) | Discord client written in SwiftUI, with a goal of feature parity with customisation and Quality-of-Life additions! | [![Swift][Swift-Badge]][Swift-Url] | 🟢 Active  |
 | [Sakuracord](https://github.com/SakuraCordApp/SakuraCord) | Discord client made with Swift and Swiftui, aiming to be a faster and lighter client for MacOS with a native design and all the features of Discord! | [![Swift][Swift-Badge]][Swift-Url] | 🚽🟢 Active  | 🚽 AI used |
@@ -213,7 +213,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [Spacebar Chat Client](https://spacebar.chat/) | Open source, themeable and extendable discord-compatible native Spacebar client | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🔴 Discontinued <br/> ⛔ Does not support discord.com instead is a spacebar client |
 | [Accord](https://github.com/evelyneee/accord) | Client for modern Macs | [![Swift][Swift-Badge]][Swift-Url] | 🟠 On hiatus, since December 2022 |
 | [Unofficial-discord-client](https://github.com/Coding-Bunker/unofficial-discord-client) | Unofficial client for discord build in C++ with Qt. | [![C++][C++-Badge]][C++-Url] | 🟠 On hiatus, since March 2022 |
-| [Ripcord](https://cancel.fm/ripcord/) | Alternative desktop chat client for Slack (and Discord) designed for power users. | [Closed source] | 🔴 Broken *(Patches[^3]\)* <br/> ⛔ *(Warning[^6]\)* |
+| [Ripcord](https://cancel.fm/ripcord/) | Alternative desktop chat client for Slack (and Discord) designed for power users. | [Closed source] | 🔴 Broken *(Patches[^3]\)* <br/> ⛔ *(Warning[^5]\)* |
 | [MiniCord](https://github.com/OJddJO/MiniCord) | A minimalist version of Discord based on the web version. | [![C++][C++-Badge]][C++-Url] | 🟠 On hiatus, since Oct 2022  |
 | [Swiftcordv1](https://web.archive.org/web/20260629173133/https://github.com/SwiftcordApp/Swiftcord/tree/main) | A completely native Discord client for macOS built 100% in Swift and SwiftUI! | [![Swift][Swift-Badge]][Swift-Url] | 🔴 Broken/Abandoned |
 | [6cord](https://gitlab.com/diamondburned/6cord) | A terminal front-end for the Discord chat service | [![Go][Go-Badge]][Go-Url] | 🔴 Broken |
@@ -316,14 +316,13 @@ The following are server implementations that reimplement Discord's client-serve
 		- [Patcher](https://github.com/geniiii/patcher)
 		- [Audio Hook](https://github.com/geniiii/ripcord-audio-hook)
 [^4]: As of now we know little about this mod, but more info will be filled in as it is discovered.
-[^5]: Client missing features SpaceBar server has. 
-[^6]: Discord may temporarily suspend your account and ask you to reset password due to activities such as unauthorized token logins.
-[^7]: Dissent makes no effort to spoof a real client, and intentionally omits `X-Super-Properties` among other things a real client has.
+[^5]: Discord may temporarily suspend your account and ask you to reset password due to activities such as unauthorized token logins.
+[^6]: Dissent makes no effort to spoof a real client, and intentionally omits `X-Super-Properties` among other things a real client has.
 	  (source: [Hacker News](https://news.ycombinator.com/item?id=39763438). [Archive](http://web.archive.org/web/20260207181228/https://news.ycombinator.com/item?id=39763438) from February 7, 2026.)
 	  Dissent may cause your account to be flagged as a spammer or cause it to be banned.
-[^8]: While the owner does claim to have open-sourced the code, a long history of being behind scamming and stealing accounts has proven that they cannot be trusted nor any claims they make can be trusted. ([Source](https://drive.google.com/drive/folders/1Y2m2lMSpN3GlOcXyceaO88Ljnr8xuNcp?usp=drive_link))
-[^9]: For now we seem it best to just link to a Vencord Wiki page regarding this drama. (Source [Vencord Wiki](https://wiki.vencord.dev/article/Swiftcord). [Vencord wiki archive](https://web.archive.org/web/20261114182843/https://wiki.vencord.dev/article/Swiftcord) from November 14, 2026. Also see [Twitter screenshot from Vencord](https://r2.e-z.host/0d6d243c-fab1-41de-8ee7-252d5fae7f12/qljem55q.jpeg))
-[^10]: When it comes to Discord Work-In Progess rewrite (Phoenix). Please see [Sunbird](https://github.com/sunbird-tools/sunbird).
+[^7]: While the owner does claim to have open-sourced the code, a long history of being behind scamming and stealing accounts has proven that they cannot be trusted nor any claims they make can be trusted. ([Source](https://drive.google.com/drive/folders/1Y2m2lMSpN3GlOcXyceaO88Ljnr8xuNcp?usp=drive_link))
+[^8]: For now we seem it best to just link to a Vencord Wiki page regarding this drama. (Source [Vencord Wiki](https://wiki.vencord.dev/article/Swiftcord). [Vencord wiki archive](https://web.archive.org/web/20261114182843/https://wiki.vencord.dev/article/Swiftcord) from November 14, 2026. Also see [Twitter screenshot from Vencord](https://r2.e-z.host/0d6d243c-fab1-41de-8ee7-252d5fae7f12/qljem55q.jpeg))
+[^9]: When it comes to Discord Work-In Progess rewrite (Phoenix). Please see [Sunbird](https://github.com/sunbird-tools/sunbird).
 
 ## Contributing
 
